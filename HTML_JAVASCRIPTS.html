@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Javascript</title>
+</head>
+<body>
+
+	<h2>Question 1</h2>
+	<p id="content1">Welcome to my page</p>
+	<button type="button" onclick='document.getElementById("content1").innerHTML="I love to learn web design"'>Click here</button>
+
+	<h2>Question 2</h2>
+	<p id="style1">Hello! Welcome to Faculty of Information Management</p>
+	<script>
+		function mystyle()
+		{
+			document.getElementById("style1").style.fontSize="25px";
+			document.getElementById("style1").style.color="blue";
+			document.getElementById("style1").style.backgroundColor="yellow";
+			document.getElementById("style1").style.fontFamily="Courier New";
+		}
+	</script>
+
+	<button type="button" onclick="mystyle()">Click here</button>
+
+	<h2>Question 3</h2>
+	<script>
+		function myImage(a)
+		{
+			var pict;
+			if (a==1)
+			{
+				pict="image/guitar.jpeg"
+			}
+			else
+			{
+				pict="image/slash.jpeg"
+			}
+			document.getElementById('rockers').src=pict;
+		}
+	</script>
+	<img src="image/guitar.jpeg" width="200" height="200" id="rockers">
+		<p>
+			<button type="button" onclick="myImage(1)">rocknroll 1</button>
+			<button type="button" onclick="myImage(3)">rocknroll 2</button>
+		</p>
+
+		<h2>Question 4</h2>
+		<script>
+			{
+				alert("Assalamualaikum. \n Selamat datang ke kelas IMS456. \n Semoga kita beroleh ilmu yang bermanfaat")
+			}
+		</script>
+		<h2>Question 5</h2>
+		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15935.209238201187!2d101.68824423534157!3d3.146805924745327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc49d3e30988d7%3A0x464a4b7fda23c09a!2sCity%20Centre%2C%20Kuala%20Lumpur%2C%20Wilayah%20Persekutuan%20Kuala%20Lumpur!5e0!3m2!1sms!2smy!4v1765267410277!5m2!1sms!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"></iframe>
+
+</body>
+</html>
